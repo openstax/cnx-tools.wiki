@@ -6,7 +6,7 @@ The content copy tool is written in python and meant to be run on Mac OS. Let's 
 The tool is made up of a set of scripts:
 
 * [content-copy.py](cct-content-copy.py)
-* [[setup.sh]]
+* [setup.sh](cct-setup.sh)
 * example-settings.json
 * example-input.tsv
 * \_\_init\_\_.py
