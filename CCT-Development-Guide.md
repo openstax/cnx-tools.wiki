@@ -12,7 +12,7 @@ The tool is made up of a set of scripts:
 * \_\_init\_\_.py
 * lib/
     * [bookmap.py](cct-bookmap.py)
-    * [[command_line_interface.py]]
+    * [command_line_interface.py](cct-command_line_interface.py)
     * [[http_util.py]]
     * [[makemultipart.py]]
     * [[operation_objects.py]]
