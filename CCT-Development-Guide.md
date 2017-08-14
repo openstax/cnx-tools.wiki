@@ -13,7 +13,7 @@ The tool is made up of a set of scripts:
 * lib/
     * [bookmap.py](cct-bookmap.py)
     * [command_line_interface.py](cct-command_line_interface.py)
-    * [[http_util.py]]
+    * [http_util.py](cct-http_util.py)
     * [[makemultipart.py]]
     * [[operation_objects.py]]
     * [[role_updates.py]]
