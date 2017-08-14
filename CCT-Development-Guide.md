@@ -16,6 +16,6 @@ The tool is made up of a set of scripts:
     * [http_util.py](cct-http_util.py)
     * [makemultipart.py](cct-makemultipart.py)
     * [operation_objects.py](cct-operation_objects.py)
-    * [[role_updates.py]]
+    * [role_updates.py](cct-role_updates.py)
     * [[util.py]]
     * \_\_init\_\_.py
